@@ -11,7 +11,7 @@ namespace MO_31_2_Papikyan_NeuroWork.NeuroNet
         string pathFileWeights; //путь к файлу саниптическов весов
         protected int numofneurons; //число нейронов текущего слоя
         protected int numofprevneurons; //число нейронов предыдущего слоя
-        protected const double learningrate = 0.0471; //скорость обучения
+        protected const double learningrate = 0.0411; //скорость обучения
         protected const double momentum = 0.0491; //момент инерции
         protected double[,] lastdeltaweights; //веса предыдущей итерации
         protected Neuron[] neurons; //массив нейронов текущего слоя
